@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="logo">The Food Junction</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="reservation.html">Reservation</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<h1 class="page-title">Our Menu</h1>
+
+<section class="menu">
+<script>
+const foods=[
+{name:"Fried Chicken",price:240,img:"image/WhatsApp Image 2025-11-24 at 18.38.46_793854e5.jpg"},
+{name:"Fusta",price:50,img:"image/WhatsApp Image 2025-11-24 at 18.38.42_0345f645.jpg"},
+{name:"Cheese Pizza",price:390,img:"image/Salami-pizza-hero.jpg"},
+{name:"Pasta",price:279,img:"image/WhatsApp Image 2025-11-24 at 18.38.50_4a7e460a.jpg"},
+{name:"CasenetSalad",price:350,img:"image/WhatsApp Image 2025-11-24 at 18.57.43_2a6b8c16.jpg"},
+{name:"Naga wings",price:240,img:"image/WhatsApp Image 2025-11-24 at 18.38.44_ebeeb035.jpg"},
+{name:"Hash & capti",price:320,img:"image/WhatsApp Image 2025-11-24 at 19.08.40_bf119c13.jpg"},
+{name:"Chicken Chijlin",price:320,img:"image/WhatsApp Image 2025-11-24 at 18.57.42_01474280.jpg"},
+{name:"Wonton",price:450,img:"image/WhatsApp Image 2025-11-24 at 18.57.32_48935969.jpg"},
+{name:"Sandwich",price:270,img:"image/WhatsApp Image 2025-11-24 at 19.08.40_f981851d.jpg"},
+{name:"Ice Cream",price:120,img:"image/WhatsApp Image 2025-11-24 at 18.38.49_b13ca07e.jpg"},
+{name:"Chocolate Cake",price:800,img:"image/WhatsApp Image 2025-11-24 at 18.38.47_c2a0008c.jpg"},
+{name:"vorta illash Combo",price:420,img:"image/WhatsApp Image 2025-11-24 at 18.38.48_ffb8046a.jpg"},
+{name:"Momo",price:200,img:"image/WhatsApp Image 2025-11-24 at 18.38.47_70cc00fc.jpg"},
+{name:"Chowmin",price:399,img:"image/WhatsApp Image 2025-11-24 at 18.57.33_abfc4156.jpg"},
+{name:"Beef Pizza",price:1200,img:"image/WhatsApp Image 2025-11-24 at 19.22.55_c9448177.jpg"},
+{name:"BBQ Chicken combo",price:450,img:"image/WhatsApp Image 2025-11-24 at 18.57.33_02c1d96a.jpg"},
+{name:"Kichuri achar",price:270,img:"image/WhatsApp Image 2025-11-24 at 18.57.32_74b10d65.jpg"},
+{name:"BBQ chicken",price:700,img:"image/WhatsApp Image 2025-11-24 at 18.57.45_8e572ad3.jpg"},
+{name:"Seafood Bowl",price:800,img:"image/WhatsApp Image 2025-11-24 at 18.38.48_f47ec2cf.jpg"},
+{name:"Chicken meatball",price:190,img:"image/WhatsApp Image 2025-11-24 at 18.57.32_73b32051.jpg"},
+{name:"Chicken Curry",price:389,img:"image/WhatsApp Image 2025-11-24 at 19.08.43_020436c3.jpg"},
+{name:"Beef Biryani",price:490,img:"image/WhatsApp Image 2025-11-24 at 18.38.47_21acc471.jpg"},
+{name:"Chicken Burger",price:260,img:"image/WhatsApp Image 2025-11-24 at 18.38.46_9db2461c.jpg"},
+{name:"Lemonade",price:170,img:"image/WhatsApp Image 2025-11-24 at 18.38.50_7aa84b2c.jpg"},
+{name:"chicken soup",price:270,img:"image/WhatsApp Image 2025-11-24 at 18.57.44_56085316.jpg"},
+{name:"Coffee",price:270,img:"image/WhatsApp Image 2025-11-24 at 18.57.45_7b4ffa02.jpg"},
+{name:"Tea",price:40,img:"image/WhatsApp Image 2025-11-24 at 18.38.46_556d858d.jpg"},
+{name:"Chocolate Shake",price:190,img:"image/WhatsApp Image 2025-11-24 at 18.57.36_8895c3d9.jpg"},
+{name:"Beef crast",price:280,img:"image/WhatsApp Image 2025-11-24 at 19.08.41_67dcf517.jpg"}
+];
+foods.forEach(f=>{
+document.write(`<div class="food-item">
+<img src="${f.img}" alt="${f.name}">
+<h3>${f.name}</h3>
+<p>Price: ${f.price}</p>
+<button onclick="addToCart('${f.name}',${f.price})">Add to Cart</button>
+</div>`);
+});
+</script>
+</section>
+
+<section class="cart">
+<h2>Your Cart</h2>
+<ul id="cart-items"></ul>
+<p>Total: <span id="total">0</span></p>
+<button onclick="placeOrder()">Place Order</button>
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
